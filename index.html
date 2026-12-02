@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Study Planner</h1>
+    <p>Plan your day. Build your future.</p>
+  </header>
+
+  <main>
+    <section class="planner">
+      <h2>Today's Study Tasks</h2>
+
+      <form id="task-form">
+        <input
+          type="text"
+          id="task-input"
+          placeholder="What do you need to study?"
+          required
+        >
+        <button type="submit">Add Task</button>
+      </form>
+
+      <ul id="task-list"></ul>
+      <p id="progress">Completed: 0 / 0</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
